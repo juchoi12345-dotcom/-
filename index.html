@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My First Page</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:Arial, sans-serif;
+      background:#f4f4f4;
+      color:#333;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .card{
+      background:white;
+      width:350px;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    .card img{
+      width:120px;
+      border-radius:50%;
+      margin-bottom:20px;
+    }
+
+    .card h1{
+      margin-bottom:10px;
+      font-size:28px;
+    }
+
+    .card p{
+      margin-bottom:20px;
+      line-height:1.6;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 24px;
+      background:#222;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <img src="https://picsum.photos/200" alt="profile">
+
+    <h1>다독임</h1>
+
+    <p>
+      여기서 멈출수는 없습니다.
+      <br>
+      많이 지쳤다면 쉬어가세요.
+      <br>
+      스스로를 다독임으로 오늘 하루도 
+      <br>
+      새롭게 나아갑니다.
+      <br>
+      매일을 처음처럼.
+      <br>
+    </p>
+    
+    <a href="https://www.naver.com" class="btn" target="_blank">
+      Click Me
+    </a>
+
+  </div>
+
+</body>
+</html>
